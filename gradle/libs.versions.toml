@@ -1,5 +1,5 @@
 [versions]
-errorprone = "2.52.0"
+errorprone = "2.53.0"
 jackson = "2.23.0"
 junit = "6.1.3"
 retrofit = "3.0.0"
